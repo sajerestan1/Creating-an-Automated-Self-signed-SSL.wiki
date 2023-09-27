@@ -2,15 +2,15 @@
 
 ---
 
-#** How to Automate the Process of Creating Self-signed SSL Certificates on Kali Linux.**
+How to Automate the Process of Creating Self-signed SSL Certificates on Kali Linux.
 
-**Introduction**
+Introduction
 
 In this report, you will find a detailed guide on how to generate a self-signed SSL certificate on a Kali Linux machine through a bash script. This certificate is a valuable resource for securing different types of services, including web servers and SSH connections, especially for testing and development purposes.
 
 ---
 
-**Table of Contents**
+Table of Contents
 
 1. Requirements
 2. Steps for Automation
@@ -27,7 +27,7 @@ In this report, you will find a detailed guide on how to generate a self-signed 
 
 ---
 
-**1. Requirements**
+1. Requirements
 
 To automate the self-signed SSL certificate generation process on Kali Linux, the following requirements must be met:
 
@@ -36,7 +36,7 @@ To automate the self-signed SSL certificate generation process on Kali Linux, th
 
 ---
 
-**2. Steps for Automation**
+2. Steps for Automation
 
 This section describes how to automate the creation of a self-signed SSL certificate using a bash script.ting the Bash Script**
 
@@ -61,7 +61,7 @@ sudo cp cert.pem /etc/ssl/certs/
 sudo cp privkey.pem /etc/ssl/private/
 ```
 
-**Making the Script Executable**
+Making the Script Executable
 
 3. Make the script executable by running the following command:
 
@@ -69,7 +69,7 @@ sudo cp privkey.pem /etc/ssl/private/
 chmod +x generate-self-signed-ssl-certificate.sh
 ```
 
-**Running the Script**
+Running the Script
 
 4. Run the script to generate the self-signed SSL certificate:
 
@@ -77,7 +77,7 @@ chmod +x generate-self-signed-ssl-certificate.sh
 ./generate-self-signed-ssl-certificate.sh
 ```
 
-**Updating the Trusted Certificate Store**
+Updating the Trusted Certificate Store
 
 5. To make the self-signed SSL certificate trusted by web browsers, copy the `cert.pem` file to the `/usr/local/share/ca-certificates` directory:
 
@@ -99,19 +99,19 @@ This step ensures that the self-signed certificate is recognized as a trusted ce
 
 In addition to automating the SSL certificate generation, here are the steps to set up an Amazon EC2 instance to address the SSH "Connection Refused" issue:
 
-**Launching an EC2 Instance**
+Launching an EC2 Instance
 
 - Log into the AWS platform and launch an EC2 instance, naming it Stanserver.
 
-**Configuring Inbound Rules**
+Configuring Inbound Rules
 
 - Ensure that the inbound rule for the EC2 instance allows SSH connections.
 
-**Connecting to the EC2 Instance**
+Connecting to the EC2 Instance
 
 - Launch your terminal on Kali Linux and navigate to the parent folder of your SSL folder.
 
-**Troubleshooting SSH Connection Refused**
+Troubleshooting SSH Connection Refused
 
 1. First, check if SSH is installed:
 
@@ -181,10 +181,10 @@ Ensure that SSH is active (status "running").
 
 ---
 
-4. **Conclusion**
+4. Conclusion
 
 To summarize, this report offers a detailed walkthrough for automating the production of a self-signed SSL certificate on Kali Linux and configuring an Amazon EC2 instance to resolve SSH "Connection Refused" problems. By following the instructions provided, you can quickly generate and deploy a self-signed SSL certificate for testing and development purposes, all while ensuring smooth SSH connectivity to your EC2 instance.
 
-Please don't hesitate to contact us if you need any further help or have additional questions.
-![KALI terminal image](https://drive.google.com/file/d/1yivDQLhb19kkmSs9kSj7s2wtFYVoQHQo/view?usp=drive_link)
+Please don't hesitate to contact me if you need any further help or have additional questions.
+
 ---
